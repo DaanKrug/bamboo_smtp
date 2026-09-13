@@ -1,5 +1,7 @@
 # Contributing
 
+[ FORK FROM ORIGINAL PROJECT FOR PERSONAL PURPOSES - NOT OPEN FOR COLLABORATION YET ]
+
 We welcome Pull Requests from anyone 👐
 
 By participating in this project, you agree to abide by its [Code of Conduct](CODE_OF_CONDUCT.md).
@@ -17,5 +19,15 @@ Before submitting a Pull Request, please ensure the following:
 $ git clone https://github.com/fewlinesco/bamboo_smtp.git
 $ cd bamboo_smtp
 $ mix deps.get
+$ mix test
+```
+
+## Setup Fork
+
+```
+$ git clone https://github.com/DaanKrug/bamboo_smtp.git
+$ cd bamboo_smtp
+$ mix deps.get
+$ mix c (compile)
 $ mix test
 ```

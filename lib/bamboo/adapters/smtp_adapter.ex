@@ -40,7 +40,7 @@ defmodule Bamboo.SMTPAdapter do
 
   @behaviour Bamboo.Adapter
 
-  require Logger
+  #require Logger
 
   @required_configuration [:server, :port]
   @default_configuration %{

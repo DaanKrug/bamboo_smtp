@@ -1,5 +1,12 @@
 # CHANGELOG
 
+
+## 5.0.0
+
+- Fork from original repository to DaanKrug account - To migrate elixir version to 1.20
+
+https://github.com/DaanKrug/bamboo_smtp
+
 ## 4.2.2
 
 - Use punycode for unicode characters in domain name to fix encoding errors ([#198])
