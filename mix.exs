@@ -2,7 +2,7 @@ defmodule BambooSmtp.Mixfile do
   use Mix.Project
 
   @project_url "https://github.com/DaanKrug/bamboo_smtp"
-  @version "5.0.0"
+  @version "5.0.2"
 
   def project do
     [
@@ -24,25 +24,24 @@ defmodule BambooSmtp.Mixfile do
   end
 
   def application do
-    [applications: [:gen_smtp, :logger, :bamboo]]
+    [extra_applications: [:gen_smtp, :logger, :bamboo]]
   end
 
   defp deps do
     [
       # core
-      {:bamboo, "~> 2.2.0"},
+      {:bamboo, "~> 2.5.0"},
       {:gen_smtp, "~> 1.3.0"},
       {:poison, "~> 6.0"},
       {:httpoison, "~> 3.0"},
-      {:plug, "~> 1.18"},
+      {:plug, "~> 1.20"},
 
       # dev / test
       {:credo, "~> 1.7.19", only: [:dev, :test]},
       {:excoveralls, "~> 0.18.5", only: :test},
 
       # doc
-      {:ex_doc, "~> 0.24.0", only: :docs},
-      {:inch_ex, "~> 2.0.0", only: :docs}
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false}
     ]
   end
 

@@ -1,14 +1,9 @@
-# Bamboo.SMTPAdapter
+# Bamboo.SMTPAdapter Fork
 
-[![Build Status](https://github.com/fewlinesco/bamboo_smtp/workflows/Bamboo%20SMTP/badge.svg)](https://github.com/fewlinesco/bamboo_smtp/actions)
-[![Inline docs](http://inch-ci.org/github/fewlinesco/bamboo_smtp.svg)](http://inch-ci.org/github/fewlinesco/bamboo_smtp)
-[![Module Version](https://img.shields.io/hexpm/v/bamboo_smtp.svg)](https://hex.pm/packages/bamboo_smtp)
-[![Hex Docs](https://img.shields.io/badge/hex-docs-lightgreen.svg)](https://hexdocs.pm/bamboo_smtp/)
-[![Total Download](https://img.shields.io/hexpm/dt/bamboo_smtp.svg)](https://hex.pm/packages/bamboo_smtp)
-[![License](https://img.shields.io/hexpm/l/bamboo_smtp.svg)](https://github.com/fewlinesco/bamboo_smtp/blob/main/LICENSE)
-[![Last Updated](https://img.shields.io/github/last-commit/fewlinesco/bamboo_smtp.svg)](https://github.com/fewlinesco/bamboo_smtp/commits/main)
+A fork from adapter for the [Bamboo SMTP](https://github.com/fewlinesco/bamboo_smtp) email app.
+Provides migration to elixir 1.20 version. Points 3 and forward the informations still as original repository (and the owner of this repository do not grant nothing - you should test).
 
-An adapter for the [Bamboo](https://github.com/thoughtbot/bamboo) email app.
+This version is corrected and checked for vulnerabilities at publish time.
 
 ## Installation
 
@@ -18,15 +13,15 @@ The package can be installed as:
 
    ```elixir
    def deps do
-     [{:bamboo_smtp, "~> 4.1.0"}]
+     [{:krug_bamboo_smtp, "~> 5.0.2"}]
    end
    ```
 
-2. Add `:bamboo` and `:bamboo_smtp` to your list of applications in `mix.exs`:
+2. Add `:bamboo` and `:krug_bamboo_smtp` to your list of applications in `mix.exs`:
 
    ```elixir
    def application do
-     [applications: [:bamboo, :bamboo_smtp]]
+     [applications: [:bamboo, :krug_bamboo_smtp]]
    end
    ```
 
@@ -77,11 +72,11 @@ You can find more information about advanced features in the [Wiki](https://gith
 
 ## Code of Conduct
 
-By participating in this project, you agree to abide by its [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+By participating in this project, you agree to abide by its [CODE OF CONDUCT] CODE_OF_CONDUCT.md
 
 ## Contributing
 
-You can see the specific [CONTRIBUTING](CONTRIBUTING.md) guide.
+You can see the specific [CONTRIBUTING] CONTRIBUTING.md guide.
 
 ## License
 
