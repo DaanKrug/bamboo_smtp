@@ -13,7 +13,7 @@ The package can be installed as:
 
    ```elixir
    def deps do
-     [{:krug_bamboo_smtp, "~> 5.0.2"}]
+     [{:krug_bamboo_smtp, "~> 5.0.4"}]
    end
    ```
 
