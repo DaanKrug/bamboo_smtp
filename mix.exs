@@ -2,7 +2,7 @@ defmodule BambooSmtp.Mixfile do
   use Mix.Project
 
   @project_url "https://github.com/DaanKrug/bamboo_smtp"
-  @version "5.0.2"
+  @version "5.0.3"
 
   def project do
     [
@@ -32,7 +32,7 @@ defmodule BambooSmtp.Mixfile do
       # core
       {:bamboo, "~> 2.5.0"},
       {:gen_smtp, "~> 1.3.0"},
-      {:poison, "~> 6.0"},
+      {:krug_poison, "~> 7.0.1"},
       {:httpoison, "~> 3.0"},
       {:plug, "~> 1.20"},
 
